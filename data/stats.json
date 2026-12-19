@@ -1,10 +1,10 @@
 {
   "scholar": {
-    "citations": 351,
+    "citations": 352,
     "hIndex": 5
   },
   "papers": {
-    "aaai2020": 264,
+    "aaai2020": 265,
     "ijcai2021": 56
   },
   "pydl85": {
@@ -12,5 +12,5 @@
     "commits": 634,
     "stars": 70
   },
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-19"
 }
